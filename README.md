@@ -54,8 +54,34 @@ $ cat /etc/hosts
 
 *В качестве решения домашнего задания приложите скриншоты из веб-интерфейса с информацией о доступных нодах в кластере и включённой политикой.*
 
-![rabbitmq](https://github.com/gaming4funNel/sdb-homework-11-04/blob/main/img/rabbitmq4.png)
+![rabbitmq](https://github.com/AlexDen1990/hw_RabbitMQ_queues_11-04-hw/blob/main/Screenshot_1.jpg)
 
-![rabbitmq](https://github.com/gaming4funNel/sdb-homework-11-04/blob/main/img/rabbitmq5.png)
+![rabbitmq](https://github.com/AlexDen1990/hw_RabbitMQ_queues_11-04-hw/blob/main/Screenshot_3.jpg)
+
+Также приложите вывод команды с двух нод:
+
+```shell script
+$ rabbitmqctl cluster_status
+```
+![rabbitmq](https://github.com/AlexDen1990/hw_RabbitMQ_queues_11-04-hw/blob/main/Screenshot_6.jpg)
+
+![rabbitmq](https://github.com/AlexDen1990/hw_RabbitMQ_queues_11-04-hw/blob/main/Screenshot_7.jpg)
+
+Для закрепления материала снова запустите скрипт producer.py и приложите скриншот выполнения команды на каждой из нод:
+
+```shell script
+$ rabbitmqadmin get queue='hello'
+```
+
+![rabbitmq](https://github.com/AlexDen1990/hw_RabbitMQ_queues_11-04-hw/blob/main/Screenshot_8.jpg)
+
+![rabbitmq](https://github.com/AlexDen1990/hw_RabbitMQ_queues_11-04-hw/blob/main/Screenshot_9.jpg)
+
+
+После чего попробуйте отключить одну из нод, желательно ту, к которой подключались из скрипта, затем поправьте параметры подключения в скрипте consumer.py на вторую ноду и запустите его.
+
+*Приложите скриншот результата работы второго скрипта.*
+
+![rabbitmq](https://github.com/AlexDen1990/hw_RabbitMQ_queues_11-04-hw/blob/main/Screenshot_10.jpg)
 
 
